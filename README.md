@@ -1,3 +1,4 @@
+
 # ☁️ Cloud Arcade: Gaming Website on AWS
 
 **AWS Capstone Project | Group 53 | B.Tech CS **
@@ -142,3 +143,7 @@ How compute (EC2), storage (S3, EBS), networking (VPC) and permissions (IAM) wor
 
 ---
 *Group "55,56" "57,58" "59,50" | B.Tech CS  | AWS Capstone Project*
+=======
+# Claude-Arcade-Gaming-Website
+It is a gaming website for fun loving gamers which gives a highly interesting and adaptive environment to the users
+
